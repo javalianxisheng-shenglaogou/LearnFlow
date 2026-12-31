@@ -1,0 +1,60 @@
+# ---------- Python / 后端 ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+.venv.*/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ---------- 环境变量与密钥（禁止提交，仅保留示例） ----------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+id_rsa*
+id_ed25519*
+
+# ---------- 本地数据库、导出与日志（含真实学习数据，禁止提交） ----------
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+*.log
+logs/
+backend/learning_companion.db
+backend/tests/*.db
+
+# ---------- Node / 前端 ----------
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/.vite/
+frontend/*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ---------- IDE 与系统文件 ----------
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- 临时文件与一次性脚本 ----------
+*.tmp
+*.bak
+*.swp
+_doc_update_*.py
+debug_*.db
